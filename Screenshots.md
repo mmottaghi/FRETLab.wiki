@@ -4,8 +4,8 @@
 ###Spectrum Analyzer
 ![Spectrum Analyzer](https://github.com/mmottaghi/FRETLab/wiki/pics/scrshots/spec_anlz.png)
 <br/><hr>
-###Time Resolved
-![Time Resolved](https://github.com/mmottaghi/FRETLab/wiki/pics/scrshots/tim_res.png)
+###Time Response
+![Time Response](https://github.com/mmottaghi/FRETLab/wiki/pics/scrshots/tim_res.png)
 <br/><hr>
 ###Charts
 ![Charts](https://github.com/mmottaghi/FRETLab/wiki/pics/scrshots/charts.png)
