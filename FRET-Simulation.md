@@ -1,1 +1,1 @@
-![Sample Simulation File](sample_sim_file.png)
+![Sample Simulation File](https://github.com/mmottaghi/FRETLab/wiki/pics/sample_sim_file.png)
